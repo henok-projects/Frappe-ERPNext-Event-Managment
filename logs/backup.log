@@ -1,0 +1,14 @@
+/bin/sh: 1: /home/henok/.local/bin/bench: not found
+set -o pipefail; /usr/bin/mariadb-dump --user=_dc7b45105e3dd3c9 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _dc7b45105e3dd3c9 | /usr/bin/gzip >> ./event.localhost/private/backups/20251202_180003-event_localhost-database.sql.gz
+
+Backup Summary for event.localhost at 2025-12-02 18:00:06.338356
+Config  : /home/henok/frappe-bench/sites/event.localhost/private/backups/20251202_180003-event_localhost-site_config_backup.json 149.0B
+Database: /home/henok/frappe-bench/sites/event.localhost/private/backups/20251202_180003-event_localhost-database.sql.gz 291.4KiB
+Backup for Site event.localhost has been successfully completed
+/bin/sh: 1: /home/henok/.local/bin/bench: not found
+set -o pipefail; /usr/bin/mariadb-dump --user=_dc7b45105e3dd3c9 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _dc7b45105e3dd3c9 | /usr/bin/gzip >> ./event.localhost/private/backups/20251203_180002-event_localhost-database.sql.gz
+
+Backup Summary for event.localhost at 2025-12-03 18:00:04.177039
+Config  : /home/henok/frappe-bench/sites/event.localhost/private/backups/20251203_180002-event_localhost-site_config_backup.json 149.0B
+Database: /home/henok/frappe-bench/sites/event.localhost/private/backups/20251203_180002-event_localhost-database.sql.gz 314.0KiB
+Backup for Site event.localhost has been successfully completed

@@ -1,0 +1,22 @@
+2025-12-04 08:01:53,763 WARNING database DDL Query made to DB:
+alter table `tabSocial Media Link` add column if not exists parentfield varchar(140)
+2025-12-04 08:01:53,882 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSocial Media Link` ADD COLUMN `url` varchar(140)
+2025-12-04 08:02:36,396 WARNING database DDL Query made to DB:
+alter table `tabSocial Media Link` add column if not exists parent varchar(140)
+2025-12-04 08:02:36,398 WARNING database DDL Query made to DB:
+alter table `tabSocial Media Link` add column if not exists parenttype varchar(140)
+2025-12-04 08:02:36,400 WARNING database DDL Query made to DB:
+alter table `tabSocial Media Link` add column if not exists parentfield varchar(140)
+2025-12-04 08:03:42,407 WARNING database DDL Query made to DB:
+alter table `tabTalk Speaker` add column if not exists parent varchar(140)
+2025-12-04 08:03:42,407 WARNING database DDL Query made to DB:
+alter table `tabTalk Speaker` add column if not exists parent varchar(140)
+2025-12-04 08:03:42,413 WARNING database DDL Query made to DB:
+alter table `tabTalk Speaker` add column if not exists parenttype varchar(140)
+2025-12-04 08:03:42,413 WARNING database DDL Query made to DB:
+alter table `tabTalk Speaker` add column if not exists parenttype varchar(140)
+2025-12-04 08:03:42,421 WARNING database DDL Query made to DB:
+alter table `tabTalk Speaker` add column if not exists parentfield varchar(140)
+2025-12-04 08:03:42,421 WARNING database DDL Query made to DB:
+alter table `tabTalk Speaker` add column if not exists parentfield varchar(140)
